@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist-test",
+    "declaration": false,
+    "sourceMap": false,
+    "types": ["node"],
+    "lib": ["ES2021", "DOM"]
+  },
+  "include": [
+    "src/token.ts"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "private": true,
+  "name": "typora-community-plugin.upyun-token-preview",
+  "version": "1.0.2",
+  "description": "Generate temporary UPYUN _upt tokens for Typora image preview without writing tokens into Markdown files.",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c rollup.config.js",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build:test && node test/token.test.mjs",
+    "pack": "npm run build && node pack.js"
+  },
+  "keywords": [
+    "typora",
+    "typora-community-plugin",
+    "upyun",
+    "token",
+    "preview"
+  ],
+  "author": "Sky1Wu",
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/core": "^7.23.2",
+    "@babel/preset-env": "^7.23.2",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-replace": "^5.0.4",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@rollup/plugin-virtual": "^3.0.2",
+    "@types/jquery": "3.3.1",
+    "@types/node": "16.18.0",
+    "@types/typora": "npm:@typora-community-plugin/typora-types@^1.0.5",
+    "@typora-community-plugin/core": "2.0.20",
+    "archiver": "^5.3.2",
+    "rollup": "^4.1.4",
+    "rollup-plugin-typora": "npm:@typora-community-plugin/rollup-plugin-typora@^1.0.0",
+    "tslib": "^2.6.2",
+    "typescript": "^5.1.6"
+  }
+}

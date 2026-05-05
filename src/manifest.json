@@ -1,0 +1,12 @@
+{
+  "id": "typora-community-plugin.upyun-token-preview",
+  "name": "UPYUN Token Preview",
+  "description": "Generate temporary UPYUN _upt tokens for image preview without writing tokens into Markdown files.",
+  "author": "Sky1Wu",
+  "authorUrl": "https://github.com/sky1wu",
+  "repo": "sky1wu/typora-plugin-upyun-token-preview",
+  "version": "1.0.2",
+  "minAppVersion": "1.5.0",
+  "minCoreVersion": "2.0.0-beta.31",
+  "platforms": ["win32", "linux", "darwin"]
+}
